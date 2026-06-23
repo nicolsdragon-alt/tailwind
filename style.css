@@ -1,0 +1,11 @@
+/* O que o navegador realmente lê no arquivo final */
+.bg-blue-500 {
+  background-color: rgb(59, 130, 246);
+}
+.p-4 {
+  padding: 1rem;
+}
+.meu-botao:hover {
+  background-color: #d97706;
+  transform: translateY(-2px);
+}
